@@ -25,5 +25,10 @@ def get_item(item_id):
     return jsonify(dict(row))
 
 
+from reports import bp  # noqa: E402
+
+app.register_blueprint(bp)
+
+
 if __name__ == "__main__":
     app.run(host="127.0.0.1", port=8080)
